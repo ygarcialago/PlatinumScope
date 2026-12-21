@@ -73,7 +73,7 @@ export default function SearchBar() {
     <section className={styles.barraBuscador}>
       <div className={styles.barraContenido}>
         <Link className={styles.link} to={'/'} onClick={() => document.title = 'PlatinumScope'}>
-          <h2 className={styles.tituloBuscador}>PlatinumScope - Reviews de mis platinos</h2>
+          <h2 className={styles.tituloBuscador}>PlatinumScope - Reviews de platinos</h2>
         </Link>
         <select
           className={styles.categorySelect}
