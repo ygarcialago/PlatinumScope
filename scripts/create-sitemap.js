@@ -1,6 +1,8 @@
 import fs from "fs";
 import path from "path";
 
+//Pequeño script que monta el sitemap (con todas las reviews) al subirlo al pages.
+
 const BASE_URL = "https://platinumscope.pages.dev";
 const SITEMAP_PATH = "public/sitemap.xml";
 

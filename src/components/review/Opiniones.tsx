@@ -1,8 +1,10 @@
 import type { Opinion } from "../../types/Reviews";
 import styles from '../../styles/modules/reviewComponents/opinion.module.css'
 
+//Type para que le puedas pasar la opinión del objeto Review a esta función. TODO -> ver si se puede sacar de aquí para hacerlo modular.
 type Props = { opinion?: Opinion };
 
+//Función que forma el apartado de Opinión en la página de review.
 export function Opiniones({ opinion }: Props) {
   if (!opinion) return null;
 

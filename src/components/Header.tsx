@@ -1,5 +1,6 @@
 import "../styles/general/index.css"
 
+//Header antiguo no usado
 function Header() {
   return (
     <header>

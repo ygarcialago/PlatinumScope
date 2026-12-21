@@ -1,5 +1,6 @@
 import styles from '../styles/modules/Footer.module.css'
 
+//Footer común en todas las páginas.
 function Footer() {
   return (
     <footer className={styles.footer}>

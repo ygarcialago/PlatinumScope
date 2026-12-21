@@ -1,5 +1,7 @@
 import '../styles/general/index.css';
 
+//Esto lo puedo usar para un "sobre mí"
+
 function Intro() {
   return (
     <section className="intro">

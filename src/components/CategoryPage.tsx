@@ -7,10 +7,12 @@ import SearchBar from "./SearchBar";
 import styles from '../styles/modules/category.module.css';
 import Footer from "./Footer";
 
+//Función que da la página de los juegos de X categoría.
 export default function CategoryPage() {
   const { tag } = useParams();
   const [reviews, setReviews] = useState<Review[]>([]);
 
+  //useEffect para hacer fetch a las reviews y filtrar por la categoría que seleccionaste.
   useEffect(() => {
     fetch("/data/reviews.json")
       .then(res => res.json())
@@ -20,6 +22,7 @@ export default function CategoryPage() {
       });
   }, [tag]);
 
+  //useEffect para cambiar el title para añadir la categoría.
   useEffect(() => {document.title = `Platinum Scope - ${tag?.toLocaleUpperCase()}` })
 
   return (

@@ -3,10 +3,11 @@ import { Link } from "react-router-dom";
 import styles from "../../styles/modules/mainPageComponents/CategorySection.module.css";
 import type { Review } from "../../types/Reviews";
 
-
+//Función que forma la sección de las categorías en la página principal. 
 export default function CategorySection() {
     const [availableCategories, setAvailableCategories] = useState<string[]>([]);
 
+    //Saca del json todas las categorías que se usan para formar las filas de categorías
     useEffect(() => {
         fetch("/data/reviews.json")
             .then(res => res.json())
@@ -34,6 +35,7 @@ export default function CategorySection() {
                         to={`/category/${cat}`}
                         className={styles.tag}
                     >
+                        //Cambia el guión bajo por un espacio y lo pone en mayúsculas.
                         {cat.replace(/_/g, " ").toUpperCase()}
                     </Link>
                 ))}

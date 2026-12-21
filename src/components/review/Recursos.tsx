@@ -1,6 +1,7 @@
 import type { Recurso, EnlaceCompra } from "../../types/Reviews";
 import styles from '../../styles/modules/reviewComponents/recursos.module.css'
 
+//Función que hace las cards de los recursos. Pide los recursos del objeto Review del que se forma.
 export function Recursos({ recursos }: { recursos?: Recurso[] }) {
   if (!recursos || recursos.length === 0) return null;
   return (
@@ -8,8 +9,11 @@ export function Recursos({ recursos }: { recursos?: Recurso[] }) {
       <h2>Recursos</h2>
 
       <div className={styles.recursosContenedor}>
+        //Recorre todos los recursos y les pone un número
         {recursos.map((r, i) => (
+          //El article es para forma el prqueño fondo en el que se apoya el iframe/OpenGraph del recurso.
           <article className={styles.recursoCard} key={i}>
+            //Si el tipo es vídeo y tiene enlace forma el iframe
             {r.tipo === "video" && r.enlace ? (
               // ---- VIDEO ----
               <iframe
@@ -49,12 +53,14 @@ export function Recursos({ recursos }: { recursos?: Recurso[] }) {
   );
 }
 
+//Función que forma el apartado de enlaces de compra con el objeto de EnlaceCompra del objeto Review del que se forma la review. TODO -> sacarlo de aquí para hacerlo modular 
 export function EnlacesCompra({ enlaces }: { enlaces?: EnlaceCompra[] }) {
   if (!enlaces || enlaces.length === 0) return null;
   return (
     <section className={styles.enlaces}>
       <h2>Comprar</h2>
       <ul className={styles.enlacesLista}>
+        //Recorre los enlaces y hace un li por cada uno.
         {enlaces.map((e, i) => (
           <li key={i}><a href={e.enlace} target="_blank" rel="noopener noreferrer">{e.plataforma}</a></li>
         ))}

@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import styles from '../styles/modules/ThemeToggle.module.css'
-
+//Función del botón para cambiar de theme. Es el botón + settear el theme en el localStorage
 export default function ThemeToggle() {
   const [theme, setTheme] = useState<"light" | "dark">("light");
 

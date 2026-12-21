@@ -6,6 +6,8 @@ import ThemeToggle from "./ThemeToggle";
 import styles from '../styles/modules/searchBar.module.css'
 import type { GameTag } from "../enum/GameTag";
 
+//Función para formar la barra común de todas las páginas. Tiene el título, el desplegable de las categorías, la searchBar en sí y el botón de modo oscuro.
+//También tiene todas las funcionalidades (buscar, mandar al inicio, etc...). TODO -> hacerlo más modular y exportar las funciones.
 export default function SearchBar() {
   const { tag } = useParams<{ tag?: string }>();
   const [query, setQuery] = useState("");
@@ -18,6 +20,7 @@ export default function SearchBar() {
   const location = useLocation();
   const navigate = useNavigate();
 
+  //Hace fetch de todas las reviews, luego, usando la clase Review, busca la key título y, con una ofuscación máxima de 0.4, muestra las reviews.
   useEffect(() => {
     fetch("/data/reviews.json")
       .then(res => res.json())
@@ -27,7 +30,7 @@ export default function SearchBar() {
           threshold: 0.4,
           ignoreLocation: true,
         }));
-
+        //Filtra las categorías de las barra de búsqueda.
         const categoriesSet = new Set<string>();
         data.forEach(review => {
           review.tags?.forEach(tag => categoriesSet.add(tag));
@@ -37,11 +40,13 @@ export default function SearchBar() {
       .catch(err => console.error("Error cargando JSON:", err));
   }, []);
 
+  //Limpia la barra de búsqueda al entrar en la página.
   useEffect(() => {
     setQuery("");
     setResults([]);
   }, [location.pathname]);
 
+  //useEffect para las búsquedas de la barra.
   useEffect(() => {
     if (!fuse) return;
 
@@ -61,6 +66,7 @@ export default function SearchBar() {
     setResults(matches);
   }, [query, category, fuse, allReviews]);
 
+  //Muestra las opciones de categorías disponibles. 
   useEffect(() => {
     if (!tag || availableCategories.length === 0) return;
 
@@ -76,6 +82,7 @@ export default function SearchBar() {
           <h2 className={styles.tituloBuscador}>PlatinumScope - Reviews de platinos</h2>
         </Link>
         <select
+        //Select de las categorías. 
           className={styles.categorySelect}
           value={category}
           onChange={(e) => {
@@ -84,6 +91,7 @@ export default function SearchBar() {
             if (value) navigate(`/category/${value}`);
           }}
         >
+          //Filtro de las categorías.
           {availableCategories.sort().map(cat => {
             if (tag && cat === "") return null;
             return <option key={cat} value={cat}>{cat.replace(/_/g, " ").toLocaleUpperCase() || "Categorías"}</option>;
@@ -97,7 +105,9 @@ export default function SearchBar() {
             value={query}
             onChange={e => setQuery(e.target.value)}
           />
+          //Lista de los resultados de la búsqueda
           <ul className={`resultados ${results.length ? "visible" : ""}`}>
+            //Filtro de la búsqueda.
             {results.map(r => (
               <li key={r.id}>
                 {r.id !== "0" ? (

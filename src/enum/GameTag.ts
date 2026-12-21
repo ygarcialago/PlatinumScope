@@ -1,3 +1,5 @@
+//Enum con las categorías
+//TODO -> cambiar la key al value en la MainPage + poner la localización en la value.
 export const GameTag = {
   ACTION: "action",
   ADVENTURE: "adventure",

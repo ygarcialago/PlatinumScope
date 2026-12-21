@@ -10,12 +10,13 @@ import { TagsSection } from "./Tags";
 import SearchBar from "../SearchBar";
 import '../../styles/general/review.css'
 import Footer from "../Footer";
-//import Header from "../Header";
 
+//Función que montar y organiza toda la página que hace la review a X juego.
 export default function ReviewPage() {
   const { id } = useParams<{ id: string }>();
   const [review, setReview] = useState<Review | null>(null);
 
+  //useEffect para sacar todas las reviews, buscar el id y, si lo encuentra, montar la página con los datos para hacer la review y cambiar el título de la pestaña.
   useEffect(() => {
     fetch("/data/reviews.json")
       .then(res => res.json())
