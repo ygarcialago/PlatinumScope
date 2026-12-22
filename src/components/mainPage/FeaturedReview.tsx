@@ -46,7 +46,7 @@ export default function FeaturedReview() {
                         </div>
                     </Link>
                 </section>
-                //Segunda y tercera review más reciente
+                {/*Segunda y tercera review más reciente*/}
                 <div className={styles.bottomRow}>
                     {featured.slice(1, 3).map((review) => (
                         <section key={review.id} className={styles.smallFeatured}>

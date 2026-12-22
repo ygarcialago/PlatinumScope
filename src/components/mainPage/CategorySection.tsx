@@ -35,7 +35,7 @@ export default function CategorySection() {
                         to={`/category/${cat}`}
                         className={styles.tag}
                     >
-                        //Cambia el guión bajo por un espacio y lo pone en mayúsculas.
+                        {/*Cambia el guión bajo por un espacio y lo pone en mayúsculas.*/}
                         {cat.replace(/_/g, " ").toUpperCase()}
                     </Link>
                 ))}

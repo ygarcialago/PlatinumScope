@@ -13,7 +13,7 @@ export function TagsSection(tags: Props) {
             <h3>Tags: </h3>
 
             <div className={styles.tagsContainer}>
-                //Recorre todas las tags y permite acceder a su página de categoría al clicar en ella.
+                {/*Recorre todas las tags y permite acceder a su página de categoría al clicar en ella.*/}
                 {tags.tags.map(tag => (
                     <span key={tag} className={styles.tag}>
                         <Link className={styles.link} to={`/category/${tag}`}>

@@ -9,11 +9,11 @@ export function Recursos({ recursos }: { recursos?: Recurso[] }) {
       <h2>Recursos</h2>
 
       <div className={styles.recursosContenedor}>
-        //Recorre todos los recursos y les pone un número
+        {/*Recorre todos los recursos y les pone un número*/}
         {recursos.map((r, i) => (
           //El article es para forma el prqueño fondo en el que se apoya el iframe/OpenGraph del recurso.
           <article className={styles.recursoCard} key={i}>
-            //Si el tipo es vídeo y tiene enlace forma el iframe
+            {/*Si el tipo es vídeo y tiene enlace forma el iframe*/}
             {r.tipo === "video" && r.enlace ? (
               // ---- VIDEO ----
               <iframe
@@ -60,7 +60,7 @@ export function EnlacesCompra({ enlaces }: { enlaces?: EnlaceCompra[] }) {
     <section className={styles.enlaces}>
       <h2>Comprar</h2>
       <ul className={styles.enlacesLista}>
-        //Recorre los enlaces y hace un li por cada uno.
+        {/*Recorre los enlaces y hace un li por cada uno.*/}
         {enlaces.map((e, i) => (
           <li key={i}><a href={e.enlace} target="_blank" rel="noopener noreferrer">{e.plataforma}</a></li>
         ))}

@@ -91,7 +91,7 @@ export default function SearchBar() {
             if (value) navigate(`/category/${value}`);
           }}
         >
-          //Filtro de las categorías.
+          {/*Filtro de las categorías.*/}
           {availableCategories.sort().map(cat => {
             if (tag && cat === "") return null;
             return <option key={cat} value={cat}>{cat.replace(/_/g, " ").toLocaleUpperCase() || "Categorías"}</option>;
@@ -105,7 +105,7 @@ export default function SearchBar() {
             value={query}
             onChange={e => setQuery(e.target.value)}
           />
-          //Lista de los resultados de la búsqueda
+          {/*Lista de los resultados de la búsqueda.*/}
           <ul className={`resultados ${results.length ? "visible" : ""}`}>
             //Filtro de la búsqueda.
             {results.map(r => (
