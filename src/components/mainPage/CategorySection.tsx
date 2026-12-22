@@ -2,6 +2,8 @@ import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import styles from "../../styles/modules/mainPageComponents/CategorySection.module.css";
 import type { Review } from "../../types/Reviews";
+import { capitalizeFirstLetter } from "../../utils/normalizeString";
+import { toTagValue } from "../../enum/GameTag";
 
 //Función que forma la sección de las categorías en la página principal. 
 export default function CategorySection() {
@@ -36,7 +38,8 @@ export default function CategorySection() {
                         className={styles.tag}
                     >
                         {/*Cambia el guión bajo por un espacio y lo pone en mayúsculas.*/}
-                        {cat.replace(/_/g, " ").toUpperCase()}
+                        {/*{cat.replace(/_/g, " ").toUpperCase()}*/}
+                        {capitalizeFirstLetter(toTagValue(cat.replaceAll(/_/g, " ").toLowerCase()))}
                     </Link>
                 ))}
             </section>

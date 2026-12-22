@@ -99,3 +99,6 @@ export const GameTag = {
 } as const;
 
 export type GameTag = typeof GameTag[keyof typeof GameTag];
+
+export const toTagValue = (tag: string): GameTag =>
+  GameTag[tag as keyof typeof GameTag] ?? (tag as GameTag);

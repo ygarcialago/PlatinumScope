@@ -4,7 +4,8 @@ import Fuse from "fuse.js";
 import type { Review } from "../types/Reviews";
 import ThemeToggle from "./ThemeToggle";
 import styles from '../styles/modules/searchBar.module.css'
-import type { GameTag } from "../enum/GameTag";
+import { toTagValue, type GameTag } from "../enum/GameTag";
+import { capitalizeFirstLetter } from "../utils/normalizeString";
 
 //Función para formar la barra común de todas las páginas. Tiene el título, el desplegable de las categorías, la searchBar en sí y el botón de modo oscuro.
 //También tiene todas las funcionalidades (buscar, mandar al inicio, etc...). TODO -> hacerlo más modular y exportar las funciones.
@@ -94,7 +95,7 @@ export default function SearchBar() {
           {/*Filtro de las categorías.*/}
           {availableCategories.sort().map(cat => {
             if (tag && cat === "") return null;
-            return <option key={cat} value={cat}>{cat.replace(/_/g, " ").toLocaleUpperCase() || "Categorías"}</option>;
+            return <option key={cat} value={cat}>{(capitalizeFirstLetter(toTagValue(cat.replace(/_/g, " ")).toLocaleLowerCase())) || "Categorías"}</option>;
           })}
         </select>
         <div className={styles.buscadorContenedor}>

@@ -1,7 +1,8 @@
 import { useParams } from "react-router-dom";
 import { useEffect, useState } from "react";
 import type { Review } from "../types/Reviews";
-import type { GameTag } from "../enum/GameTag";
+import { toTagValue, type GameTag } from "../enum/GameTag";
+import { capitalizeFirstLetter } from "../utils/normalizeString";
 import { Link } from "react-router-dom";
 import SearchBar from "./SearchBar";
 import styles from '../styles/modules/category.module.css';
@@ -23,13 +24,14 @@ export default function CategoryPage() {
   }, [tag]);
 
   //useEffect para cambiar el title para añadir la categoría.
-  useEffect(() => {document.title = `Platinum Scope - ${tag?.toLocaleUpperCase()}` })
+  useEffect(() => {document.title = `Platinum Scope - ${capitalizeFirstLetter(toTagValue(tag!))}` })
 
   return (
     <>
     <SearchBar/>
     <main className={styles.mainTagged}>
-      <h1>Categoría: {tag?.replace(/_/g, " ").toLocaleUpperCase()}</h1>
+      {/*<h1>Categoría: {tag?.replace(/_/g, " ").toLocaleUpperCase()}</h1>*/}
+      <h1>Categoría: {capitalizeFirstLetter(toTagValue(tag!.replace(/_/g, " ")).toLocaleLowerCase())}</h1>
 
       <ul>
         {reviews.map(r => (
