@@ -107,7 +107,7 @@ export default function SearchBar() {
           />
           {/*Lista de los resultados de la búsqueda.*/}
           <ul className={`resultados ${results.length ? "visible" : ""}`}>
-            //Filtro de la búsqueda.
+            {/*Filtro de la búsqueda.*/}
             {results.map(r => (
               <li key={r.id}>
                 {r.id !== "0" ? (
