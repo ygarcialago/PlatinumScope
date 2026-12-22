@@ -5,12 +5,12 @@
     "imagen": "../assets/reviewImages/milk_inside_a_bag_of_milk.jpg",
     "gameplay_imagen": "../assets/gameplayImages/milk_inside_a_bag_of_milk.jpg",
     "tags": [
-      "indie",
-      "story_rich",
-      "atmospheric",
-      "pixel_art",
-      "short",
-      "singleplayer"
+      "INDIE",
+      "STORY_RICH",
+      "ATMOSPHERIC",
+      "PIXEL_ART",
+      "SHORT",
+      "SINGLEPLAYER"
     ],
     "ficha_tecnica": {
       "plataformas": "PC, Nintendo Switch",
@@ -49,16 +49,16 @@
     "imagen": "../assets/reviewImages/resident_evil_2_remake.jpg",
     "gameplay_imagen": "../assets/gameplayImages/resident_evil_2_remake.jpg",
     "tags": [
-      "action",
-      "adventure",
-      "horror",
-      "survival",
-      "third_person",
-      "singleplayer",
-      "atmospheric",
-      "exploration",
-      "puzzle_solving",
-      "zombies"
+      "ACTION",
+      "ADVENTURE",
+      "HORROR",
+      "SURVIVAL",
+      "THIRD_PERSON",
+      "SINGLEPLAYER",
+      "ATMOSPHERIC",
+      "EXPLORATION",
+      "PUZZLE_SOLVING",
+      "ZOMBIES"
     ],
     "ficha_tecnica": {
       "plataformas": "PC, Nintendo Switch, PS5, PS4, Xbox One, Xbox Series X/S",
@@ -133,13 +133,13 @@
     "imagen": "../assets/reviewImages/game.exe.jpg",
     "gameplay_imagen": "../assets/gameplayImages/game.exe.jpg",
     "tags": [
-      "indie",
-      "horror",
-      "atmospheric",
-      "exploration",
-      "pixel_art",
-      "singleplayer",
-      "short"
+      "INDIE",
+      "HORROR",
+      "ATMOSPHERIC",
+      "EXPLORATION",
+      "PIXEL_ART",
+      "SINGLEPLAYER",
+      "SHORT"
     ],
     "ficha_tecnica": {
       "plataformas": "PC",
@@ -184,12 +184,12 @@
     "imagen": "../assets/reviewImages/emily_is_away.jpg",
     "gameplay_imagen": "../assets/gameplayImages/emily_is_away.jpg",
     "tags": [
-      "indie",
-      "story_rich",
-      "casual",
-      "singleplayer",
-      "retro",
-      "short"
+      "INDIE",
+      "STORY_RICH",
+      "CASUAL",
+      "SINGLEPLAYER",
+      "RETRO",
+      "SHORT"
     ],
     "ficha_tecnica": {
       "plataformas": "PC",
@@ -232,13 +232,13 @@
     "imagen": "../assets/reviewImages/unsorted_horror.jpg",
     "gameplay_imagen": "../assets/gameplayImages/unsorted_horror.jpg",
     "tags": [
-      "horror",
-      "puzzle",
-      "puzzle_solving",
-      "atmospheric",
-      "singleplayer",
-      "indie",
-      "short"
+      "HORROR",
+      "PUZZLE",
+      "PUZZLE_SOLVING",
+      "ATMOSPHERIC",
+      "SINGLEPLAYER",
+      "INDIE",
+      "SHORT"
     ],
     "ficha_tecnica": {
       "plataformas": "PC",
