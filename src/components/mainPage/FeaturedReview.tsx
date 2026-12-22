@@ -39,7 +39,7 @@ export default function FeaturedReview() {
                             alt={featured[0].titulo}
                             className={styles.image}
                         />
-                        //Review más reciente 
+                        {/*Review más reciente*/}
                         <div className={styles.overlay}>
                             <h2>{featured[0].titulo}</h2>
                             {/* <p>Última review →</p> */}
