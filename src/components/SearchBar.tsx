@@ -6,6 +6,7 @@ import ThemeToggle from "./ThemeToggle";
 import styles from '../styles/modules/searchBar.module.css'
 import { toTagValue, type GameTag } from "../enum/GameTag";
 import { capitalizeFirstLetter } from "../utils/normalizeString";
+import { useTranslation } from "react-i18next";
 
 //Función para formar la barra común de todas las páginas. Tiene el título, el desplegable de las categorías, la searchBar en sí y el botón de modo oscuro.
 //También tiene todas las funcionalidades (buscar, mandar al inicio, etc...). TODO -> hacerlo más modular y exportar las funciones.
@@ -18,6 +19,7 @@ export default function SearchBar() {
   const [category, setCategory] = useState<GameTag | "">("");
   const [availableCategories, setAvailableCategories] = useState<string[]>([]);
 
+  const { t } = useTranslation();
   const location = useLocation();
   const navigate = useNavigate();
 
@@ -95,7 +97,9 @@ export default function SearchBar() {
           {/*Filtro de las categorías.*/}
           {availableCategories.sort().map(cat => {
             if (tag && cat === "") return null;
-            return <option key={cat} value={cat}>{(capitalizeFirstLetter(toTagValue(cat.replace(/_/g, " ")).toLocaleLowerCase())) || "Categorías"}</option>;
+            return <option key={cat} value={cat}>
+              {(capitalizeFirstLetter(t(`tags.${toTagValue(cat)}`, {defaultValue : t('categories')})))}
+              </option>;
           })}
         </select>
         <div className={styles.buscadorContenedor}>

@@ -2,12 +2,14 @@ import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import styles from "../../styles/modules/mainPageComponents/CategorySection.module.css";
 import type { Review } from "../../types/Reviews";
+import { useTranslation } from "react-i18next";
 import { capitalizeFirstLetter } from "../../utils/normalizeString";
 import { toTagValue } from "../../enum/GameTag";
 
 //Función que forma la sección de las categorías en la página principal. 
 export default function CategorySection() {
     const [availableCategories, setAvailableCategories] = useState<string[]>([]);
+    const { t } = useTranslation()
 
     //Saca del json todas las categorías que se usan para formar las filas de categorías
     useEffect(() => {
@@ -28,7 +30,7 @@ export default function CategorySection() {
 
     return (
         <div className={styles.container}>
-            <h1 className={styles.title}>Categorías</h1>
+            <h1 className={styles.title}>{t('categories')}</h1>
 
             <section className={styles.grid}>
                 {availableCategories.sort().map((cat) => (
@@ -37,9 +39,7 @@ export default function CategorySection() {
                         to={`/category/${cat}`}
                         className={styles.tag}
                     >
-                        {/*Cambia el guión bajo por un espacio y lo pone en mayúsculas.*/}
-                        {/*{cat.replace(/_/g, " ").toUpperCase()}*/}
-                        {capitalizeFirstLetter(toTagValue(cat.replaceAll(/_/g, " ").toLowerCase()))}
+                        {capitalizeFirstLetter(t(`tags.${toTagValue(cat)}`))}
                     </Link>
                 ))}
             </section>
