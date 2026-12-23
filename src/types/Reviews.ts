@@ -62,3 +62,14 @@ export type Review = {
   addedAt: string;
   completedAt?: string;
 };
+
+// Fuera del componente
+export const requisitoKeys: Record<keyof Requisitos, string> = {
+  cpu: "CPU",
+  ram: "RAM",
+  gpu: "GPU",
+  so: "SO",
+  disco: "disk_space",
+  directX: "directX",
+  notas: "notes",
+};
