@@ -5,6 +5,7 @@ import { toTagValue, type GameTag } from "../enum/GameTag";
 import { capitalizeFirstLetter } from "../utils/normalizeString";
 import { Link } from "react-router-dom";
 import SearchBar from "./SearchBar";
+import { useTranslation } from "react-i18next";
 import styles from '../styles/modules/category.module.css';
 import Footer from "./Footer";
 
@@ -12,6 +13,7 @@ import Footer from "./Footer";
 export default function CategoryPage() {
   const { tag } = useParams();
   const [reviews, setReviews] = useState<Review[]>([]);
+  const { t } = useTranslation() 
 
   //useEffect para hacer fetch a las reviews y filtrar por la categoría que seleccionaste.
   useEffect(() => {
@@ -24,14 +26,16 @@ export default function CategoryPage() {
   }, [tag]);
 
   //useEffect para cambiar el title para añadir la categoría.
-  useEffect(() => {document.title = `Platinum Scope - ${capitalizeFirstLetter(toTagValue(tag!))}` })
+  useEffect(() => {
+    document.title = `Platinum Scope - ${capitalizeFirstLetter(t(`tags.${toTagValue(tag!)}`))}`;
+  }, [tag, t])
+  
 
   return (
     <>
     <SearchBar/>
     <main className={styles.mainTagged}>
-      {/*<h1>Categoría: {tag?.replace(/_/g, " ").toLocaleUpperCase()}</h1>*/}
-      <h1>Categoría: {capitalizeFirstLetter(toTagValue(tag!.replace(/_/g, " ")).toLocaleLowerCase())}</h1>
+      <h1>{capitalizeFirstLetter(t('category'))}: {capitalizeFirstLetter(t(`tags.${toTagValue(tag!)}`))}</h1>
 
       <ul>
         {reviews.map(r => (
