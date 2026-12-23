@@ -20,6 +20,11 @@
     background-color: var(--color-border);
     padding: 16px;
     border-radius: 12px;
+    text-shadow:
+    -0.5px -0.5px 0 #000000,
+     0.5px -0.5px 0 #000000,
+    -0.5px  0.5px 0 #000000,
+     0.5px  0.5px 0 #000000;
 }
 
 .featured {
