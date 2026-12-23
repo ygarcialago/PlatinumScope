@@ -1,12 +1,15 @@
 import type { Recurso, EnlaceCompra } from "../../types/Reviews";
 import styles from '../../styles/modules/reviewComponents/recursos.module.css'
+import { useTranslation } from "react-i18next";
+
 
 //Función que hace las cards de los recursos. Pide los recursos del objeto Review del que se forma.
 export function Recursos({ recursos }: { recursos?: Recurso[] }) {
   if (!recursos || recursos.length === 0) return null;
+  const { t } = useTranslation()
   return (
     <section className={styles.recursos}>
-      <h2>Recursos</h2>
+      <h2>{t('resources')}</h2>
 
       <div className={styles.recursosContenedor}>
         {/*Recorre todos los recursos y les pone un número*/}
@@ -56,9 +59,10 @@ export function Recursos({ recursos }: { recursos?: Recurso[] }) {
 //Función que forma el apartado de enlaces de compra con el objeto de EnlaceCompra del objeto Review del que se forma la review. TODO -> sacarlo de aquí para hacerlo modular 
 export function EnlacesCompra({ enlaces }: { enlaces?: EnlaceCompra[] }) {
   if (!enlaces || enlaces.length === 0) return null;
+  const { t } = useTranslation()
   return (
     <section className={styles.enlaces}>
-      <h2>Comprar</h2>
+      <h2>{t('to_buy')}</h2>
       <ul className={styles.enlacesLista}>
         {/*Recorre los enlaces y hace un li por cada uno.*/}
         {enlaces.map((e, i) => (

@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import styles from "../../styles/modules/mainPageComponents/StatsComponent.module.css";
+import { useTranslation } from "react-i18next";
 
 //Tipo de dato que almacena la info. de stats.json. TODO -> sacar este type de aquí
 type Stats = {
@@ -10,6 +11,7 @@ type Stats = {
 //Función que muestra las estadísticas totales sobre los platinos (de un .json, nada de API) 
 export default function StatsComponent() {
     const [stats, setStats] = useState<Stats | null>(null);
+    const { t } = useTranslation()
 
     //useEffect para leer los datos del json
     useEffect(() => {
@@ -23,9 +25,9 @@ export default function StatsComponent() {
 
     return (
         <div className={styles.statsContainer}>
-            <h2>Stats</h2>
-            <p>Juegos platinados: {stats.games_completed}</p>
-            <p>Horas dedicadas: {stats.hours_dedicated}</p>
+            <h2>{t('stats')}</h2>
+            <p>{t('platined_games')}: {stats.games_completed}</p>
+            <p>{t('dedicated_hours')}: {stats.hours_dedicated}</p>
         </div>
     );
 }

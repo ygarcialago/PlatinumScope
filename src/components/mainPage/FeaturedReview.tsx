@@ -2,9 +2,11 @@ import { useEffect, useMemo, useState } from "react";
 import type { Review } from "../../types/Reviews";
 import styles from "../../styles/modules/mainPageComponents/FeaturedReview.module.css"
 import { Link } from "react-router-dom";
+import { useTranslation } from "react-i18next";
 
 export default function FeaturedReview() {
     const [reviews, setReviews] = useState<Review[]>([]);
+    const { t } = useTranslation()
 
     //Saca todas las reviews y rellena la lista de Review con los datos extraidos.
     useEffect(() => {
@@ -30,7 +32,7 @@ export default function FeaturedReview() {
 
     return (
         <div className={styles.container}>
-            <h1 className={styles.title}>Últimas reviews</h1>
+            <h1 className={styles.title}>{t('last_reviews')}</h1>
             <div className={styles.latestReviewsContainer}>
                 <section className={styles.featured}>
                     <Link to={`/review/${featured[0].id}`} className={styles.link}>

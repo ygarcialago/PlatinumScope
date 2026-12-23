@@ -1,14 +1,14 @@
+import { useTranslation } from 'react-i18next';
 import styles from '../styles/modules/Footer.module.css'
 
 //Footer común en todas las páginas.
 function Footer() {
+  const { t } = useTranslation()
   return (
     <footer className={styles.footer}>
       <p>© Copyright - PlatinumScope</p>
       <p>
-        Esta página es personal, pero creo que estaría bien dejar que la gente
-        opine sobre ella. Solo quiero que me avisen de ello y que lo hagan de
-        manera positiva o con comentarios que aporten.
+        {t('footer_text')}
       </p>
     </footer>
   );
