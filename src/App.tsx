@@ -1,6 +1,7 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import ReviewPage from "./components/review/ReviewPage";
 import IndexPage from './Index'
+import './i18n'
 import CategoryPage from "./components/CategoryPage";
 
 //Función para que Vite indexe las páginas que quieras
