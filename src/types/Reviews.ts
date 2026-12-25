@@ -55,8 +55,7 @@ export type ReviewIndex = {
   imagen?: string;
   gameplay_imagen?: string;
   tags: GameTag[];
-  es_review: string;
-  en_review?: string;
+  reviews: Record<string, string>;
   recursos?: Recurso[];
   enlaces_compra?: EnlaceCompra[];
   addedAt: string;
