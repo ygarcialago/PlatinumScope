@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { IDIOMA_POR_DEFECTO } from "../../utils/globalConstants";
 import { useParams } from "react-router-dom";
 import type { Review, ReviewContent, ReviewIndex } from "../../types/Reviews";
 import { FichaTecnica } from "./FichaTecnica";
@@ -33,7 +34,11 @@ export default function ReviewPage() {
         return;
       }
 
-      const ruta = lang?.startsWith("en") && base.en_review ? base.en_review : base.es_review;
+      const codigo = lang?.split("-")[0] ?? IDIOMA_POR_DEFECTO;
+      const ruta =
+        base.reviews[codigo] ??
+        base.reviews[IDIOMA_POR_DEFECTO] ??
+        Object.values(base.reviews)[0];
       const contenido: ReviewContent = await (await fetch(ruta)).json();
       if (cancelado) return;
 
