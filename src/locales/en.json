@@ -122,5 +122,8 @@
     "to_buy" : "To buy",
     "platforms" : "Platforms",
     "publisher" : "Publisher",
-    "developer" : "Developer"
+    "developer" : "Developer",
+    "ai_translation_warning" : "This content was translated with AI.",
+    "loading_review_text" : "Loading review",
+    "review_not_found" : "Review not found"
 }
