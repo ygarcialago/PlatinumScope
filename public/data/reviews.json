@@ -12,8 +12,10 @@
       "SHORT",
       "SINGLEPLAYER"
     ],
-    "es_review": "/data/reviewsData/es/milk_inside_a_bag_of_milk.json",
-    "en_review": "/data/reviewsData/en/milk_inside_a_bag_of_milk.json",
+    "reviews": {
+      "es": "/data/reviewsData/es/milk_inside_a_bag_of_milk.json",
+      "en": "/data/reviewsData/en/milk_inside_a_bag_of_milk.json"
+    },
     "enlaces_compra": [
       {
         "plataforma": "Steam",
@@ -44,8 +46,10 @@
       "PUZZLE_SOLVING",
       "ZOMBIES"
     ],
-    "es_review": "/data/reviewsData/es/resident_evil_2_remake.json",
-    "en_review": "/data/reviewsData/en/resident_evil_2_remake.json",
+    "reviews": {
+      "es": "/data/reviewsData/es/resident_evil_2_remake.json",
+      "en": "/data/reviewsData/en/resident_evil_2_remake.json"
+    },
     "recursos": [
       {
         "tipo": "video",
@@ -96,8 +100,10 @@
       "SINGLEPLAYER",
       "SHORT"
     ],
-    "es_review" : "/data/reviewsData/es/game.exe.json",
-    "en_review" : "/data/reviewsData/en/game.exe.json",
+    "reviews": {
+      "es": "/data/reviewsData/es/game.exe.json",
+      "en": "/data/reviewsData/en/game.exe.json"
+    },
     "enlaces_compra": [
       {
         "plataforma": "Steam",
@@ -120,8 +126,10 @@
       "RETRO",
       "SHORT"
     ],
-    "es_review" : "/data/reviewsData/es/emily_is_away.json",
-    "en_review" : "/data/reviewsData/en/emily_is_away.json",
+    "reviews": {
+      "es": "/data/reviewsData/es/emily_is_away.json",
+      "en": "/data/reviewsData/en/emily_is_away.json"
+    },
     "recursos": [
       {
         "tipo": "video",
@@ -152,8 +160,10 @@
       "INDIE",
       "SHORT"
     ],
-    "es_review" : "/data/reviewsData/es/unsorted_horror.json",
-    "en_review" : "/data/reviewsData/en/unsorted_horror.json",
+    "reviews": {
+      "es": "/data/reviewsData/es/unsorted_horror.json",
+      "en": "/data/reviewsData/en/unsorted_horror.json"
+    },
     "enlaces_compra": [
       {
         "plataforma": "Steam",
@@ -163,4 +173,4 @@
     "addedAt": "2026-04-15T19:24:26Z",
     "completedAt": "2025-03-12T00:00:00Z"
   }
-] 
+]
