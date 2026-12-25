@@ -1,0 +1,31 @@
+{
+    "ficha_tecnica": {
+      "plataformas": "PC",
+      "desarrollador": " Punx Studios",
+      "editor": " Punx Studios, Pergunta Fixar",
+      "requisitos_minimos": {
+        "so": "Windows 7 32 bits",
+        "cpu": "Dual core 2 GHz",
+        "ram": "4 GB",
+        "gpu": "Gráficos integrados",
+        "directX": "Versión 11",
+        "disco": "300 MB "
+      },
+      "requisitos_recomendados": {
+        "so": "Windows 10 64 bits",
+        "cpu": "Quad core 2.5 GHz",
+        "ram": "6 GB",
+        "gpu": "Tarjeta gráfica dedicada de 2 GB",
+        "directX": "Versión 12",
+        "disco": "300 MG"
+      },
+      "sinopsis": "El juego está ambientado en 1999, estás en la piel de un joven que acaba de comprar su primera computadora en una tienda de artículos usados, la máquina en sus manos pertenecía a Oliver, un desarrollador de juegos que se había suicidado hace meses. Dejó varios archivos atrás, incluida una compilación de su proyecto más ambicioso que nunca pudo ser lanzado, ¿te atreverás a jugarlo?\n\nDentro del sistema operativo tendrás la libertad de explorar lo que quieras, los archivos de Oliver, sus notas y por supuesto su juego.\nUsa los recursos del sistema operativo a tu favor para deshacerte de los malditos archivos de tu computadora, pero no será fácil, Oliver está muy orgulloso de sus creaciones y no quiere que nadie se meta con ellas.\n\nPara aumentar la inmersión de un juego basado en los años 90, se creó todo el arte del juego para representar una interfaz de sistema operativo antiguo, con muchos detalles y huevos de Pascua.\nEl \"juego dentro del juego\" también sigue la misma estética, con texturas pixeladas, renderizado con pocos colores y una atmósfera espantosa."
+    },
+    "opinion": {
+      "historia": "Aunque hace tiempo que jugara a este juego, me gustara la historia. No es muy complicada. Puede parecer genérica pero con la ambientación que genera te inclina a jugarlo.\n\nBásicamente trata de un desarrollador que se suicida y tú tienes su PC. Tras investigar un poco, encuentras el juego que estaba creando y decides ejecutarlo. Al final, el desarrollador es el malo del juego (que se quedó encerrado en su obra) y tienes que ganar en su juego. Para ello encuentras 6 coleccionables (creo que era esa cantidad) y, tras obtener una pistola, acabas con él.\n\nNo es una historia larga, ni muy memorable, pero creo que es una buena adquisición dentro de lo que cabe.",
+      "logros": "Los logros, aunque sean pocos, me parece que están muy bien pensados. No son excesivamente complicados. Sencillamente es explorar un poco a través de los menús del PC (que en mi opinión están bastante chulos) y ya irás consiguiendo los trofeos",
+      "mecanicas": "Si estas en las condiciones adecuadas (solo, de noche, con un cascos...) el juego que juegas dentro del propio juego te puede poner en tensión. Esta bastante visto eso de que tienes que huir de un monstruo que hace ruidos raros y te persigue como loco, pero creo que este juego vale la pena.",
+      "conclusiones": "Creo que por el precio al que está (5€ más o menos) vale la pena. No es extremadamente largo, pero para una tarde diferente podría venirte bien. Es una experiencia que recomiendo, sobre todo si lo pillas de rebajas."
+    },
+    "ai_translation" : false
+}

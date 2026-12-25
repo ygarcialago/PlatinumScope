@@ -1,0 +1,31 @@
+{
+    "ficha_tecnica": {
+      "plataformas": "PC",
+      "desarrollador": "Punx Studios",
+      "editor": "Punx Studios, Pergunta Fixar",
+      "requisitos_minimos": {
+        "so": "Windows 7 32-bit",
+        "cpu": "Dual core 2 GHz",
+        "ram": "4 GB",
+        "gpu": "Integrated graphics",
+        "directX": "Version 11",
+        "disco": "300 MB"
+      },
+      "requisitos_recomendados": {
+        "so": "Windows 10 64-bit",
+        "cpu": "Quad core 2.5 GHz",
+        "ram": "6 GB",
+        "gpu": "2 GB dedicated graphics card",
+        "directX": "Version 12",
+        "disco": "300 MB"
+      },
+      "sinopsis": "The game is set in 1999. You play as a young person who just bought their first computer from a thrift store—the machine belonged to Oliver, a game developer who committed suicide months ago. He left several files behind, including a build of his most ambitious project that was never released. Will you dare to play it?\n\nInside the operating system, you'll have the freedom to explore whatever you want: Oliver's files, his notes, and of course, his game.\nUse the OS's resources to your advantage to get rid of the cursed files on your computer, but it won't be easy—Oliver is very proud of his creations and doesn't want anyone messing with them.\n\nTo boost the immersion of a game set in the '90s, all the artwork was designed to resemble an old operating system interface, packed with details and Easter eggs.\nThe \"game within a game\" follows the same aesthetic, featuring pixelated textures, low-color rendering, and a creepy atmosphere."
+    },
+    "opinion": {
+      "historia": "Even though it's been a while since I played this, I liked the story. It's not very complicated. It might seem generic at first, but the atmosphere it builds really draws you in.\n\nBasically, it's about a developer who committed suicide and you end up with his PC. After digging around a bit, you find the game he was working on and decide to run it. In the end, the developer is the villain of the game (who got trapped inside his own creation) and you have to beat his game. To do that, you find 6 collectibles (I think that was the number) and, after getting a gun, you finish him off.\n\nIt's not a long story, nor is it super memorable, but I think it's a solid pickup all things considered.",
+      "logros": "The achievements, even though there aren't many, feel really well thought out. They aren't overly complicated. You just have to explore the PC's menus a bit (which are pretty cool, in my opinion) and you'll naturally unlock the trophies along the way.",
+      "mecanicas": "If you're in the right setting (alone, at night, wearing headphones...), the game-within-a-game can really build up the tension. Running away from a monster making weird noises and chasing you like crazy is a pretty overused trope, but I think this game is worth it.",
+      "conclusiones": "I think for the price (around €5), it's worth it. It's not extremely long, but for a different kind of afternoon it could hit the spot. It's an experience I'd recommend, especially if you catch it on sale."
+    },
+    "ai_translation" : true
+}

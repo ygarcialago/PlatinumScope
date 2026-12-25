@@ -1,0 +1,23 @@
+{
+    "ficha_tecnica": {
+      "plataformas": "PC",
+      "desarrollador": "Mike Klubnika",
+      "editor": "Mike Klubnika",
+      "requisitos_minimos": {
+        "so": "Windows 8/10/11",
+        "cpu": "Intel Core i5 4460",
+        "ram": "4 GB RAM",
+        "gpu": "GTX 780",
+        "directX": "Version 11",
+        "disco": "1 GB available space"
+      },
+      "sinopsis": "UNSORTED HORROR is a collection of 5 short first-person horror games, revolving around detailed machinery in a dark dystopian setting. Most of the games are roughly 10 to 15 minutes long and can be played in a single sitting. Pick a CD case, read the back cover, and embark on a short adventure.\n\nTHE GAMES:\n1. Tartarus Engine: a group of brave technicians exploits a seemingly untapped vulnerability in an ancient machine.\n2. The Other Side: operate a makeshift drill to secretly escape from a corrupted bunker.\n3. Control Room Alpha: extract data from a spider's nest.\n4. Carbon Steel: conduct a dangerous investigation in an abandoned facility.\n5. Concrete Tremor: a game revolving around plastic explosives and Soviet apartment buildings."
+    },
+    "opinion": {
+      "historia": "There isn't really a story as such. They're small games built around a single theme and don't last more than 20 minutes (at most). That said, the little bit of lore you do get is pretty interesting.",
+      "logros": "The achievements aren't complicated at all—you just have to finish each of the games and that's it.",
+      "mecanicas": "The controls feel a bit sluggish, though nothing unbearable since the spaces are small and you don't need to move around much anyway. What's really great is that each game has its own unique gimmicks (e.g., the 2nd one—the drill operates in a pretty unique way. I actually had to look up online how to use it :p) and they're all super detailed.",
+      "conclusiones": "For being free, I really recommend these minigames both for achievement hunting and just to play through them ;)."
+    },
+    "ai_translation" : true
+}
