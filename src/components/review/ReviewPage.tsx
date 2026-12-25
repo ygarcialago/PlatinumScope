@@ -21,21 +21,6 @@ export default function ReviewPage() {
   const [review, setReview] = useState<Review | null>(null);
 
   //useEffect para sacar todas las reviews, buscar el id y, si lo encuentra, montar la página con los datos para hacer la review y cambiar el título de la pestaña.
-  /*
-  useEffect(() => {
-    fetch("/data/reviews.json")
-      .then(res => res.json())
-      .then((data: Review[]) => {
-        const found = data.find(r => r.id === id);
-        setReview(found || null);
-        if (found) document.title = `PlatinumScope - ${found.titulo}`;
-      })
-      .catch(err => console.error(err));
-  }, [id]);
-
-  if (!review) return <p>Review no encontrada.</p>;
-*/
-
   useEffect(() => {
     let cancelado = false;
     isLoading(true);
