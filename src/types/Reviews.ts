@@ -48,20 +48,30 @@ export type EnlaceCompra = {
   enlace: string;
 };
 
-//Clase que representa el conjunto completo de la review. Contienen tanto lo anterior como diferentes elementos como el id o la imagen del inicio.
-export type Review = {
+// Lo que hay en reviews.json. Más identificativo por id's o rutas que por idioma.
+export type ReviewIndex = {
   id: string;
   titulo: string;
   imagen?: string;
   gameplay_imagen?: string;
   tags: GameTag[];
-  ficha_tecnica?: FichaTecnica;
-  opinion?: Opinion;
+  es_review: string;
+  en_review?: string;
   recursos?: Recurso[];
   enlaces_compra?: EnlaceCompra[];
   addedAt: string;
   completedAt?: string;
 };
+
+// Lo que hay en reviewsData/<idioma>/<id>.json. Es lo que está muy ligado al idioma 
+export type ReviewContent = {
+  ficha_tecnica?: FichaTecnica;
+  opinion?: Opinion;
+  ai_translation?: boolean;
+};
+
+//Type que representa el conjunto completo de la review. Contienen lo de reviews.json (id + rutas) y del contenido de la review (por ej., lo de /data/reviewsData/es/review.json).
+export type Review = ReviewIndex & ReviewContent;
 
 // Fuera del componente
 export const requisitoKeys: Record<keyof Requisitos, string> = {
